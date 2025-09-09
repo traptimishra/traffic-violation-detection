@@ -4,16 +4,8 @@
 
 #### To create a deep-learning-based system to detect and store information on traffic violators in a database hosted on a website to collect proof and number plates of the criminals simultaneously.
 
-## Mentors
-
-### [Pranjal Mangal](https://github.com/mangalpranjal)
-### [Maanas Verma](https://github.com/Maanas-Verma)
-
 ## Contributors 
-
-
-### [Riya Jindal](https://github.com/riyaaaa123)
-### [Yukta Agrawal](https://github.com/yukta8)
+### [Trapti Mishra](https://github.com/traptimishra)
 ### [Deepak Bhagat](https://github.com/deepakbhagatiitr)
 ### [Pranav Arya](https://github.com/pranav-iitr)
 <br/>
